@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isadora Garcia </title>
+    <meta name="description" content="Portfólio de Isadora.">
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="style.css">
+    
+  
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" onclick="scrollToSection('home')">
+                    Isadora
+                </div>
+
+                
+                <nav class="nav-desktop">
+                    <a href="#home" onclick="scrollToSection('home')" data-section="home">Início</a>
+                    <a href="#about" onclick="scrollToSection('about')" data-section="about">Sobre</a>
+                    <a href="#skills" onclick="scrollToSection('skills')" data-section="skills">Habilidades</a>
+                    <a href="#projects" onclick="scrollToSection('projects')" data-section="projects">Projetos</a>
+                    <a href="#contact" onclick="scrollToSection('contact')" data-section="contact">Contato</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button id="theme-toggle" class="btn-icon" aria-label="Alternar tema">
+                        <i data-lucide="moon" class="theme-icon"></i>
+                    </button>
+
+                  
+                    <button id="mobile-menu-toggle" class="btn-icon mobile-only" aria-label="Menu">
+                        <i data-lucide="menu" class="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+
+           
+            <nav id="mobile-nav" class="nav-mobile">
+                <a href="#home" onclick="scrollToSection('home')" data-section="home">Início</a>
+                <a href="#about" onclick="scrollToSection('about')" data-section="about">Sobre</a>
+                <a href="#skills" onclick="scrollToSection('skills')" data-section="skills">Habilidades</a>
+                <a href="#projects" onclick="scrollToSection('projects')" data-section="projects">Projetos</a>
+                <a href="#contact" onclick="scrollToSection('contact')" data-section="contact">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    
+    <main>
+     
+        <section id="home" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <p class="hero-greeting">Olá, eu sou</p>
+                        <h1 class="hero-name">Isadora Garcia</h1>
+                        <div class="hero-role">
+                            <p id="typing-text"></p>
+                        </div>
+
+                        <p class="hero-description">
+                             
+                            Desde que comecei a estudar tecnologia, me encantei por como é possível criar, resolver problemas
+                            e transformar minhas ideias em algo real através da programação. 
+
+                        </p>
+
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                                <i data-lucide="mail"></i>
+                                Entre em Contato
+                            </button>
+                           
+                            </button>
+                        </div>
+
+                        <div class="hero-social">
+                            <a href="https://github.com/garciadmelos" target="_blank" class="btn-icon">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/isadora-garcia-de-melo-silva-315a2131b/" target="_blank" class="btn-icon">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                            <a href="mailto:isadoragarciamelos2gmail.com" class="btn-icon">
+                                <i data-lucide="mail"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-image">
+                        <div class="image-container">
+                            <img src="foto_portfolio.jpg" 
+                                 alt="Isadora - Desenvolvedora" 
+                                 class="hero-photo">
+                            <div class="decorative-dot dot-1"></div>
+                            <div class="decorative-dot dot-2"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-indicator">
+                    <button class="btn-icon" onclick="scrollToSection('about')" aria-label="Rolar para baixo">
+                        <i data-lucide="chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <p class="section-description">
+                        Conheça mais sobre mim.
+                    </p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Desenvolvedora de Software, Programadora e Desenvolvedora Web.</h3>
+                        
+                        <div class="about-paragraphs">
+                            Meu nome é Isadora Garcia, sou estudante do Ensino Médio Técnico no Cotemig, em Belo Horizonte.
+
+Tenho conhecimento intermediário e experiências com C#, HTML, CSS, JavaScript, Banco de Dados e Hardware!
+Gosto de sempre aprender coisas novas e estou sempre colocando a mão na massa.
+Quando não estou estudando ou programando, gosto de escrever, ler e aprender novas linguas.
+                        </div>
+
+                        <div class="technologies">
+                            <h4>Tecnologias que domino:</h4>
+                            <div class="tech-tags">
+                                <span class="tag">JavaScript</span>
+                            
+                                
+                                <span class="tag">C#</span>
+                                <span class="tag">Banco de Dados</span>
+                                <span class="tag">HTML CSS</span>
+                                <span class="tag">Hardware</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-lucide="code"></i>
+                            </div>
+                            <h4 class="stat-value">Projetos Concluídos</h4>
+                            <p class="stat-label"></p>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-lucide="coffee"></i>
+                            </div>
+                            <h4 class="stat-value">1000%</h4>
+                            <p class="stat-label">Dedicada</p>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-lucide="lightbulb"></i>
+                            </div>
+                            <h4 class="stat-value">Ideias Transformadas</h4>
+                            <p class="stat-label"></p>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i data-lucide="users"></i>
+                            </div>
+                            <h4 class="stat-value">Clientes Satisfeitos</h4>
+                            <p class="stat-label"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h4>Código Limpo</h4>
+                        <p>Código legível, organizado e bem estruturado.</p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i data-lucide="lightbulb"></i>
+                        </div>
+                        <h4>Inovação</h4>
+                        <p>Sempre em busca de novas tecnologias e abordagens para resolver problemas.</p>
+                    </div>
+                    
+                    <div class="value-item">
+                        <div class="value-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <h4>Colaboração</h4>
+                        <p>Trabalho bem em equipe e acredito na colaboração para grandes resultados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         
+        <section id="skills" class="skills-section">
+            <div class="container">
+                
+               
+
+               
+                        
+                       
+
+                <div class="soft-skills">
+                    <h3>Soft Skills</h3>
+                    <div class="soft-skills-list">
+                        <span class="soft-skill">Comunicação Efetiva</span>
+                        <span class="soft-skill">Trabalho em Equipe</span>
+                        <span class="soft-skill">Resolução de Problemas</span>
+                        <span class="soft-skill">Pensamento Crítico</span>
+                        <span class="soft-skill">Proatividade</span>
+                        <span class="soft-skill">Liderança</span>
+                        <span class="soft-skill">Gerenciamento de Tempo</span>
+                        <span class="soft-skill">Aprendizado Contínuo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Meus Projetos</h2>
+                    <p class="section-description">
+                        Alguns dos projetos que desenvolvi, mostrando diferentes tecnologias e soluções
+                    </p>
+                    
+                    
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-image">
+                            <img src="sla.PNG" 
+                                 alt="E-commerce Platform">
+                            <div class="project-overlay">
+                                <button class="btn btn-primary" onclick="openProjectModal(0)">
+                                    <i data-lucide="eye"></i>
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                            <span class="project-status completed">Concluído</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Tulen</h3>
+                            <p></p>
+                            
+                            <div class="project-actions">
+                                <span class="project-category"></span>
+                                <div class="project-links">
+                                    <a href="https://github.com/garciadmelos" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                    <a href="https://exemplo.com" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-image">
+                            <img src="sla2.png" 
+                                 alt="Task Management App">
+                            <div class="project-overlay">
+                                <button class="btn btn-primary" onclick="openProjectModal(1)">
+                                    <i data-lucide="eye"></i>
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                            <span class="project-status development">Concluido</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>BitMap</h3>
+                            <p></p>
+                         
+                            <div class="project-actions">
+                                <span class="project-category"></span>
+                                <div class="project-links">
+                                    <a href="https://github.com/garciadmelos" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                    <a href="https://exemplo.com" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-image">
+                            <img src="sla4.PNG" 
+                                 alt="Portfolio Website">
+                            <div class="project-overlay">
+                                <button class="btn btn-primary" onclick="openProjectModal(2)">
+                                    <i data-lucide="eye"></i>
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                            <span class="project-status completed">Concluído</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Belara</h3>
+                            <p></p>
+                            
+                            <div class="project-actions">
+                                <span class="project-category"></span>
+                                <div class="project-links">
+                                    <a href="https://github.com/garciadmelos" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                    <a href="https://exemplo.com" target="_blank" class="btn-icon-small">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="github-link">
+                    <p> Confira meu GitHub!</p>
+                    <a href="https://github.com/garciadmelos" target="_blank" class="btn btn-outline">
+                        <i data-lucide="github"></i>
+                        Visitar GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Entre em Contato</h2>
+                    <p class="section-description">
+                        Tem um projeto em mente? Vamos conversar sobre como posso ajudar a transformar sua ideia em realidade!
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-intro">
+                            <h3>Vamos trabalhar juntos!</h3>
+                            <p>
+                                Estou sempre abertoa a novos projetos, oportunidades 
+                                e parcerias. Se você tem uma ideia ou precisa de ajuda 
+                                com desenvolvimento web, não hesite em entrar em contato.
+                            </p>
+                        </div>
+
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p>isadoragarciamelos@gmai.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Telefone</h4>
+                                    <p>(31) 9507-2141</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Localização</h4>
+                                    <p>Belo Horizonte, MG - Brasil</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="schedule-card">
+                            <h4>Horário de Atendimento</h4>
+                            <div class="schedule-list">
+                                <div class="schedule-item">
+                                    <span>Segunda - Sexta:</span>
+                                    <span>8h às 18h</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span>Sábado:</span>
+                                    <span>9h às 16h</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span>Domingo:</span>
+                                    <span>11h às 14h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nome Completo *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Telefone *</label>
+                                <input type="tel" id="phone" name="phone" required maxlength="15">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Mensagem *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i data-lucide="send"></i>
+                                <span class="btn-text">Enviar Mensagem</span>
+                                <div class="loading-spinner" style="display: none;"></div>
+                            </button>
+
+                            <p class="form-disclaimer">
+                                * Campos obrigatórios. Seus dados estão protegidos e não serão compartilhados.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="response-guarantee">
+                    <i data-lucide="check-circle"></i>
+                    <span>Resposta garantida em até 24 horas</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Isadora Garcia</h3>
+                    <p>
+                        Desenvolvedora de Software, Programadora e Desenvolvedora Web
+                    </p>
+                    <div class="footer-contact">
+                        <div> Entre em contato: </p>isadoragarciamelos@gmai.com</div>
+                        <div> (31) 9507-2141</div>
+                        <div>Belo Horizonte, MG - Brasil</div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <nav class="footer-nav">
+                        <a href="#home" onclick="scrollToSection('home')">Início</a>
+                        <a href="#about" onclick="scrollToSection('about')">Sobre</a>
+                        <a href="#skills" onclick="scrollToSection('skills')">Habilidades</a>
+                        <a href="#projects" onclick="scrollToSection('projects')">Projetos</a>
+                        <a href="#contact" onclick="scrollToSection('contact')">Contato</a>
+                    </nav>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Conecte-se</h3>
+                    <p>Siga-me nas redes sociais para acompanhar meus projetos e artigos.</p>
+                    
+                    <div class="footer-social">
+                        <a href="https://github.com/garciadmelos" target="_blank" class="btn-icon">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/isadora-garcia-de-melo-silva-315a2131b/" target="_blank" class="btn-icon">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:isadoragarciamelos@gmail.com" class="btn-icon">
+                            <i data-lucide="mail"></i>
+                        </a>
+                    </div>
+
+                    <div class="availability">
+                        <div class="status-dot"></div>
+                        <span>Disponível para projetos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <span>© 2025 Isadora Garcia</span>
+                </div>
+
+                <div class="footer-tech">
+                    <span>Desenvolvido com HTML, CSS & JavaScript</span>
+                    <button id="scroll-top" class="btn-icon" onclick="scrollToTop()" aria-label="Voltar ao topo">
+                        <i data-lucide="arrow-up"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="footer-quote">
+                <p>
+                    
+"Somos o que repetidamente fazemos. A excelência, portanto, não é um feito, mas um hábito."
+— Aristóteles
+
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <button class="modal-close" onclick="closeProjectModal()">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div id="modal-body" class="modal-body">
+                
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
