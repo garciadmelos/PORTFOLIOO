@@ -173,3 +173,6 @@ Para rodar o projeto localmente:
 
 ```bash
 git clone https://github.com/seu-usuario/seu-repositorio.git
+Abra a pasta do projeto.
+Execute o arquivo: index.html
+O site será aberto diretamente no navegador.
